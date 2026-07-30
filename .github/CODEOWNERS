@@ -1,0 +1,7 @@
+# Tantan must review changes to release channels, trust anchors, and workflows.
+/.github/CODEOWNERS @futantan
+/.github/workflows/ @futantan
+/Formula/ @futantan
+/install.sh @futantan
+/latest.json @futantan
+/keys/ferrier-hook-release.pub @futantan

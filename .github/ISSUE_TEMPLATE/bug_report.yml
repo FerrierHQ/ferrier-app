@@ -1,0 +1,96 @@
+name: Bug report
+description: Report a reproducible problem with Ferrier or ferrier-hook.
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve Ferrier.
+        Remove access tokens, pairing URLs, private keys, credentials, hostnames, and other sensitive data before submitting.
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: Describe the problem and its user-visible impact.
+      placeholder: Tell us what you saw.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: List the smallest reliable sequence that reproduces the problem.
+      placeholder: |
+        1. Run ...
+        2. Open ...
+        3. Observe ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: Describe what you expected to happen.
+    validations:
+      required: true
+  - type: dropdown
+    id: host_os
+    attributes:
+      label: Host operating system
+      options:
+        - macOS
+        - Linux
+        - Not applicable
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: host_arch
+    attributes:
+      label: Host architecture
+      description: For example, arm64 or amd64.
+      placeholder: arm64
+  - type: dropdown
+    id: install_method
+    attributes:
+      label: ferrier-hook installation method
+      options:
+        - Homebrew
+        - Manual installer
+        - Not installed
+        - Unknown
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: hook_version
+    attributes:
+      label: ferrier-hook version
+      description: Provide the version reported by ferrier-hook when available.
+      placeholder: Not available
+  - type: input
+    id: ios_version
+    attributes:
+      label: Ferrier iOS app version
+      description: Provide the app version when the problem involves the iOS app.
+      placeholder: Not applicable
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Redacted diagnostics
+      description: Paste relevant ferrier-hook doctor output or logs after removing all sensitive data.
+      render: shell
+  - type: textarea
+    id: additional_context
+    attributes:
+      label: Additional context
+      description: Add screenshots or other details that help explain the problem.
+  - type: checkboxes
+    id: redaction
+    attributes:
+      label: Sensitive data check
+      options:
+        - label: I removed access tokens, pairing URLs, private keys, credentials, hostnames, and other sensitive data.
+          required: true

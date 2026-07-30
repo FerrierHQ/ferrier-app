@@ -1,0 +1,52 @@
+name: Feature request
+description: Suggest an improvement to Ferrier or ferrier-hook.
+title: "[Feature]: "
+labels:
+  - enhancement
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Describe the user problem before proposing a solution.
+        Do not include access tokens, pairing URLs, private keys, credentials, or other sensitive data.
+  - type: textarea
+    id: problem
+    attributes:
+      label: User problem
+      description: Explain who is affected, what they are trying to do, and what blocks them today.
+      placeholder: When I ..., I cannot ..., which means ...
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Desired outcome
+      description: Describe the result you want without assuming a particular implementation.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed approach
+      description: Share a concrete interaction or implementation idea if you have one.
+  - type: checkboxes
+    id: area
+    attributes:
+      label: Affected area
+      description: Select every area that appears relevant.
+      options:
+        - label: Ferrier iOS app
+        - label: ferrier-hook
+        - label: Installation or updates
+        - label: Documentation
+        - label: Other
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Current alternatives
+      description: Describe any workaround you use today.
+  - type: textarea
+    id: additional_context
+    attributes:
+      label: Additional context
+      description: Add examples, screenshots, or links that clarify the request.
